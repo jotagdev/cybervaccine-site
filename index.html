@@ -25,7 +25,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 .wm svg{width:32px;height:32px}
 .wm b{font-weight:600;font-size:16px;letter-spacing:.16em}
 .tag{font-size:13px;color:var(--mute)}
-main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,80px);max-width:1240px;width:100%;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,20px)}
+main{flex:1;display:grid;place-items:center;padding:clamp(24px,5vh,64px) max(5vw,20px)}
 .k{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--blue);margin-bottom:18px}
 .k i{width:8px;height:8px;border-radius:50%;background:var(--blue)}
 @media(prefers-reduced-motion:no-preference){.k i{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}}
@@ -36,10 +36,9 @@ p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:34em;margin:
 .eds b{display:block;font-size:26px;font-weight:300;letter-spacing:-.02em}
 .eds span{font-size:14px;color:var(--mute)}
 .seal{display:grid;place-items:center}
-.seal svg{width:min(100%,580px);height:auto}
+.seal svg{width:min(78vh,88vw,640px);height:auto;display:block}
 .spin{transform-origin:150px 150px;transform-box:view-box}
 @media(prefers-reduced-motion:no-preference){.spin{animation:rot 90s linear infinite}.spin.rev{animation-duration:160s;animation-direction:reverse}@keyframes rot{to{transform:rotate(360deg)}}}
-@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.seal{order:-1}.seal svg{width:min(84%,420px)}}
 </style>
 </head>
 <body>
@@ -49,22 +48,8 @@ p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:34em;margin:
 </header>
 
 <main>
-  <div>
-    <span class="k"><i></i>Coming soon</span>
-    <h1>Immunity, on record.</h1>
-    <p class="lead">Security patches delivered as monthly doses, and a seal that proves your organization is immunized.</p>
-    <div class="eds">
-      <div><b>Lite</b><span>Open source. Apply the doses and issue your own seal.</span></div>
-      <div><b>Full</b><span>The platform. Every dose verified, every seal on public record.</span></div>
-    </div>
-  </div>
   <div class="seal" id="seal" role="img" aria-label="The CyberVaccine seal"></div>
 </main>
-
-<footer>
-  <span>© 2026 CyberVaccine</span>
-  <span>cybervaccine.ai</span>
-</footer>
 
 <script>
 {
